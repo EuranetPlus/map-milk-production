@@ -1,13 +1,12 @@
 {
-  "title": "Katere države EU ponujajo najboljše zaposlitvene možnosti?",
-  "subtitle": "Prihodnja rast zaposlenosti v teh državah v letih 2022–2035 je ocenjena na 5,6 %.",
+  "title": "Koliko mleka se proizvede v EU?",
+  "subtitle": "Leta 2025 je EU proizvedla 164,2 milijona ton surovega mleka, kar je 1,5 % več kot leta 2024. Kravje mleko je predstavljalo približno 97 % celotne proizvodnje. Nemčija je bila največja proizvajalka kravjega mleka, sledili sta ji Francija in Poljska.",
   "textNoteDescription": "Opomba",
-  "textNote": "sdchdc",
+  "textNote": "Številke se nanašajo na skupno proizvodnjo surovega mleka na kmetijah, vključno z mlekom krav, ovac, koz in bivolov. Podatki so izraženi v tisoč tonah in vključujejo mleko, dostavljeno mlekarnam, ter mleko, porabljeno na kmetijah.",
   "textSourceDescription": "Vir",
-  "textSource": "sdcshdc",
+  "textSource": "Eurostat (2026)",
   "linkDataAccessDescription": "Dostop do podatkov",
-  "extraInfo_DE": "Nemčija pospešuje uvedbo obnovljive energije, cilj je 80 % čiste energije do leta 2030",
-  "extraInfo_FR": "Francoski parlament je med protesti po vsej državi potrdil predlog zakona o veliki reformi priseljevanja",
-  "legend1": "Ni podatkov",
+  "legend1": "Ni na voljo podatkov",
+  "customUnitLabel": "tisoč ton",
   "tooltipExtraInfoLabel": "Kliknite tukaj"
 }
