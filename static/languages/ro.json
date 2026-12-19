@@ -1,13 +1,12 @@
 {
-  "title": "Care țări UE oferă cele mai bune perspective de angajare?",
-  "subtitle": "Creșterea viitoare a ocupării forței de muncă în aceste țări în perioada 2022-2035 este estimată la 5,6%.",
+  "title": "Cât lapte se produce în UE?",
+  "subtitle": "În 2025, UE a produs 164,2 milioane de tone de lapte crud, o creștere de 1,5% față de 2024. Laptele de vacă a reprezentat aproximativ 97% din producția totală. Germania a fost cel mai mare producător de lapte de vacă, urmată de Franța și Polonia.",
   "textNoteDescription": "Nota",
-  "textNote": "sdchdc",
+  "textNote": "Cifrele se referă la producția totală de lapte crud din ferme, inclusiv lapte de la vaci, oi, capre și bivolițe. Datele sunt exprimate în mii de tone și includ laptele livrat către fabricile de produse lactate, precum și laptele utilizat în ferme.",
   "textSourceDescription": "Sursă",
-  "textSource": "sdcshdc",
+  "textSource": "Eurostat (2026)",
   "linkDataAccessDescription": "Accesați datele",
-  "extraInfo_DE": "Germania accelerează lansarea energiei regenerabile, țintește 80% energie curată până în 2030",
-  "extraInfo_FR": "Parlamentul francez aprobă un proiect de lege major de reformă a imigrației pe fondul protestelor la nivel național",
-  "legend1": "Nu există date disponibile",
+  "legend1": "Nu sunt disponibile date",
+  "customUnitLabel": "mii de tone",
   "tooltipExtraInfoLabel": "Click aici"
 }
