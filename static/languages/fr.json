@@ -1,13 +1,12 @@
 {
-  "title": "Quels pays de l’UE offrent les meilleures perspectives d’emploi ?",
-  "subtitle": "La croissance future de l’emploi dans ces pays en 2022-2035 est estimée à 5,6 %.",
+  "title": "Quelle quantité de lait est produite dans l'ensemble de l'UE ?",
+  "subtitle": "En 2025, l’UE a produit 164,2 millions de tonnes de lait cru, soit une hausse de 1,5 % par rapport à 2024. Le lait de vache représentait environ 97 % de la production totale. L’Allemagne était le premier producteur de lait de vache, suivie de la France et de la Pologne.",
   "textNoteDescription": "Note",
-  "textNote": "sdchdc",
+  "textNote": "Les chiffres se rapportent à la production totale de lait cru dans les exploitations agricoles, incluant le lait de vache, de brebis, de chèvre et de bufflonne. Les données sont exprimées en milliers de tonnes et comprennent le lait livré aux laiteries ainsi que le lait utilisé dans les exploitations.",
   "textSourceDescription": "Source",
-  "textSource": "sdcshdc",
+  "textSource": "Eurostat (2026)",
   "linkDataAccessDescription": "Accéder aux données",
-  "extraInfo_DE": "L'Allemagne accélère le déploiement des énergies renouvelables et vise 80 % d'énergie propre d'ici 2030",
-  "extraInfo_FR": "Le Parlement français approuve un important projet de loi sur la réforme de l'immigration au milieu de manifestations à l'échelle nationale",
   "legend1": "Aucune donnée disponible",
+  "customUnitLabel": "mille tonnes",
   "tooltipExtraInfoLabel": "Cliquez ici"
 }
