@@ -1,13 +1,12 @@
 {
-  "title": "Welke EU-landen bieden de beste werkgelegenheidsvooruitzichten?",
-  "subtitle": "De toekomstige werkgelegenheidsgroei in deze landen in de periode 2022-2035 wordt geschat op 5,6%.",
+  "title": "Hoeveel melk wordt er in de EU geproduceerd?",
+  "subtitle": "In 2025 produceerde de EU 164,2 miljoen ton rauwe melk, een stijging van 1,5% ten opzichte van 2024. Koemelk was goed voor ongeveer 97% van de totale productie. Duitsland was de grootste producent van koemelk, gevolgd door Frankrijk en Polen.",
   "textNoteDescription": "Opmerking",
-  "textNote": "sdchdc",
+  "textNote": "De cijfers hebben betrekking op de totale rauwe melkproductie op boerderijen, inclusief melk van koeien, schapen, geiten en buffels. De gegevens worden uitgedrukt in duizend ton en omvatten zowel melk die aan zuivelbedrijven wordt geleverd als melk die op de boerderijen zelf wordt gebruikt.",
   "textSourceDescription": "Bron",
-  "textSource": "sdcshdc",
+  "textSource": "Eurostat (2026)",
   "linkDataAccessDescription": "Toegang tot de gegevens",
-  "extraInfo_DE": "Duitsland versnelt uitrol van hernieuwbare energie, streeft naar 80% schone energie in 2030",
-  "extraInfo_FR": "Frans parlement keurt groot wetsvoorstel immigratiehervorming goed te midden van landelijke protesten",
   "legend1": "Geen gegevens beschikbaar",
+  "customUnitLabel": "duizend ton",
   "tooltipExtraInfoLabel": "Klik hier"
 }
