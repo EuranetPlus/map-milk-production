@@ -1,13 +1,12 @@
 {
-  "title": "Welche EU-Länder bieten die besten Beschäftigungsaussichten?",
-  "subtitle": "Das künftige Beschäftigungswachstum in diesen Ländern im Zeitraum 2022–2035 wird auf 5,6 % geschätzt.",
+  "title": "Wie viel Milch wird in der EU insgesamt produziert?",
+  "subtitle": "Im Jahr 2025 produzierte die EU 164,2 Millionen Tonnen Rohmilch, ein Anstieg von 1,5 % gegenüber 2024. Kuhmilch machte dabei rund 97 % der Gesamtproduktion aus. Deutschland war der größte Kuhmilchproduzent, gefolgt von Frankreich und Polen.",
   "textNoteDescription": "Notiz",
-  "textNote": "sdchdc",
+  "textNote": "Die Zahlen beziehen sich auf die gesamte Rohmilchproduktion der landwirtschaftlichen Betriebe, einschließlich der Milch von Kühen, Schafen, Ziegen und Büffeln. Die Daten sind in Tausend Tonnen angegeben und umfassen sowohl die an Molkereien gelieferte als auch die auf den Höfen verbrauchte Milch.",
   "textSourceDescription": "Quelle",
-  "textSource": "Abonnieren",
-  "linkDataAccessDescription": "Zugriff auf die Daten",
-  "extraInfo_DE": "Deutschland beschleunigt Ausbau erneuerbarer Energien und strebt bis 2030 80 % sauberen Stromanteil an",
-  "extraInfo_FR": "Französisches Parlament verabschiedet inmitten landesweiter Proteste ein umfassendes Gesetz zur Einwanderungsreform",
+  "textSource": "Eurostat (2026)",
+  "linkDataAccessDescription": "Greifen Sie auf die Daten zu.",
   "legend1": "Keine Daten verfügbar",
+  "customUnitLabel": "tausend Tonnen",
   "tooltipExtraInfoLabel": "klicken Sie hier"
 }
