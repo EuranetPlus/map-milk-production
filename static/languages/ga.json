@@ -1,13 +1,12 @@
 {
-  "title": "Cé na tíortha san AE a thairgeann na hionchais fostaíochta is fearr?",
-  "subtitle": "Meastar gur 5.6% an fás fostaíochta amach anseo sna tíortha seo in 2022-2035.",
+  "title": "Cé mhéad bainne a tháirgtear ar fud an AE?",
+  "subtitle": "Sa bhliain 2025, tháirg an AE 164.2 milliún tonna bainne amh, méadú 1.5% i gcomparáid le 2024. Bhain bainne bó thart ar 97% den táirgeadh iomlán. Ba í an Ghearmáin an táirgeoir bainne bó ba mhó, agus an Fhrainc agus an Pholainn ina diaidh sin.",
   "textNoteDescription": "Nóta",
-  "textNote": "sdchdc",
+  "textNote": "Tagraíonn na figiúirí do tháirgeadh iomlán bainne amh ar fheirmeacha, lena n-áirítear bainne ó bha, caoirigh, gabhair agus buabhaill. Léirítear sonraí i mílte tonna agus áirítear bainne a sheachadtar chuig déiríochtaí chomh maith le bainne a úsáidtear ar fheirmeacha.",
   "textSourceDescription": "Foinse",
-  "textSource": "sdcshdc",
-  "linkDataAccessDescription": "Faigh rochtain ar na sonraí",
-  "extraInfo_DE": "Luathaíonn an Ghearmáin Rolladh Amach Fuinnimh In-athnuaite, Dírítear 80% ar Chumhacht Ghlan faoi 2030",
-  "extraInfo_FR": "Formheasann Parlaimint na Fraince Bille um Athchóiriú an Mhór-Imirce i measc Agóidí ar fud na tíre",
+  "textSource": "Eurostat (2026)",
+  "linkDataAccessDescription": "Rochtain ar na sonraí",
   "legend1": "Níl aon sonraí ar fáil",
+  "customUnitLabel": "míle tonna",
   "tooltipExtraInfoLabel": "Cliceáil anseo"
 }
