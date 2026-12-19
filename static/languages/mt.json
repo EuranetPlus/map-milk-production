@@ -1,13 +1,12 @@
 {
-  "title": "Liema pajjiżi tal-UE joffru l-aħjar prospetti ta' impjieg?",
-  "subtitle": "It-tkabbir futur fl-impjiegi f'dawn il-pajjiżi fl-2022-2035 huwa stmat għal 5.6%.",
+  "title": "Kemm jiġi prodott ħalib fl-UE kollha?",
+  "subtitle": "Fl-2025, l-UE pproduċiet 164.2 miljun tunnellata ta’ ħalib mhux ipproċessat, żieda ta’ 1.5% meta mqabbel mal-2024. Il-ħalib tal-baqra kien jammonta għal madwar 97% tal-produzzjoni totali. Il-Ġermanja kienet l-akbar produttur tal-ħalib tal-baqra, segwita minn Franza u l-Polonja.",
   "textNoteDescription": "Nota",
-  "textNote": "sdchdc",
+  "textNote": "Iċ-ċifri jirreferu għall-produzzjoni totali tal-ħalib mhux ipproċessat fl-irziezet, inkluż il-ħalib mill-baqar, in-nagħaġ, il-mogħoż u l-bufli. Id-dejta hija espressa f'elf tunnellata u tinkludi l-ħalib ikkunsinnat lill-imħaleb kif ukoll il-ħalib użat fl-irziezet.",
   "textSourceDescription": "Sors",
-  "textSource": "sdcshdc",
-  "linkDataAccessDescription": "Aċċessa għad-data",
-  "extraInfo_DE": "Il-Ġermanja Tħaffef il-Ħruġ tal-Enerġija Rinnovabbli, Timmira 80% Enerġija Nadifa sal-2030",
-  "extraInfo_FR": "Il-Parlament Franċiż Japprova Abbozz ta' Liġi ta' Riforma Maġġuri fl-Immigrazzjoni Fost Protesti Nazzjonali",
+  "textSource": "L-Eurostat (2026)",
+  "linkDataAccessDescription": "Aċċessa d-dejta",
   "legend1": "L-ebda dejta disponibbli",
+  "customUnitLabel": "elf tunnellata",
   "tooltipExtraInfoLabel": "Ikklikkja hawn"
 }
