@@ -1,13 +1,12 @@
 {
-  "title": "Koje zemlje EU-a nude najbolje izglede za zapošljavanje?",
-  "subtitle": "Budući rast zaposlenosti u tim zemljama u razdoblju 2022. – 2035. procjenjuje se na 5,6%.",
+  "title": "Koliko se mlijeka proizvodi u cijeloj EU?",
+  "subtitle": "U 2025. godini EU je proizvela 164,2 milijuna tona sirovog mlijeka, što je povećanje od 1,5% u odnosu na 2024. godinu. Kravlje mlijeko činilo je otprilike 97% ukupne proizvodnje. Njemačka je bila najveći proizvođač kravljeg mlijeka, a slijede Francuska i Poljska.",
   "textNoteDescription": "Bilješka",
-  "textNote": "sdchdc",
+  "textNote": "Brojke se odnose na ukupnu proizvodnju sirovog mlijeka na farmama, uključujući mlijeko od krava, ovaca, koza i bivola. Podaci su izraženi u tisućama tona i uključuju mlijeko isporučeno mljekarama, kao i mlijeko korišteno na farmama.",
   "textSourceDescription": "Izvor",
-  "textSource": "sdcshdc",
-  "linkDataAccessDescription": "Pristupite podacima",
-  "extraInfo_DE": "Njemačka ubrzava uvođenje obnovljive energije, cilj je 80% čiste energije do 2030.",
-  "extraInfo_FR": "Francuski parlament odobrio veliki nacrt zakona o useljeničkoj reformi usred prosvjeda diljem zemlje",
+  "textSource": "Eurostat (2026.)",
+  "linkDataAccessDescription": "Pristup podacima",
   "legend1": "Nema dostupnih podataka",
+  "customUnitLabel": "tisuću tona",
   "tooltipExtraInfoLabel": "Kliknite ovdje"
 }
