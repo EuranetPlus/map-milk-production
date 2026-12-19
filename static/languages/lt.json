@@ -1,13 +1,12 @@
 {
-  "title": "Kurios ES šalys siūlo geriausias įsidarbinimo perspektyvas?",
-  "subtitle": "Skaičiuojama, kad būsimas užimtumo augimas šiose šalyse 2022–2035 m. sieks 5,6 proc.",
+  "title": "Kiek pieno pagaminama visoje ES?",
+  "subtitle": "2025 m. ES pagamino 164,2 mln. tonų žalio pieno – 1,5 % daugiau nei 2024 m. Karvės pienas sudarė apie 97 % visos produkcijos. Didžiausia karvės pieno gamintoja buvo Vokietija, po jos sekė Prancūzija ir Lenkija.",
   "textNoteDescription": "Pastaba",
-  "textNote": "sdchdc",
+  "textNote": "Pateikti skaičiai rodo bendrą žalio pieno gamybą ūkiuose, įskaitant karvių, avių, ožkų ir buivolių pieną. Duomenys pateikti tūkstančiais tonų ir apima tiek pieninėms pristatytą, tiek ūkiuose sunaudotą pieną.",
   "textSourceDescription": "Šaltinis",
-  "textSource": "sdcshdc",
-  "linkDataAccessDescription": "Pasiekite duomenis",
-  "extraInfo_DE": "Vokietija paspartina atsinaujinančios energijos diegimą ir siekia 80 % švarios energijos iki 2030 m.",
-  "extraInfo_FR": "Prancūzijos parlamentas, kilus protestams visoje šalyje, patvirtino pagrindinį imigracijos reformos įstatymo projektą",
+  "textSource": "Eurostatas (2026 m.)",
+  "linkDataAccessDescription": "Prieiga prie duomenų",
   "legend1": "Nėra duomenų",
-  "tooltipExtraInfoLabel": "Spauskite čia"
+  "customUnitLabel": "tūkstantis tonų",
+  "tooltipExtraInfoLabel": "Spustelėkite čia"
 }
