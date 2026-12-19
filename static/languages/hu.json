@@ -1,13 +1,12 @@
 {
-  "title": "Mely uniós országok kínálják a legjobb foglalkoztatási kilátásokat?",
-  "subtitle": "A foglalkoztatás jövőbeni növekedése ezekben az országokban 2022 és 2035 között 5,6%-ra becsülhető.",
+  "title": "Mennyi tejet termelnek az EU-ban?",
+  "subtitle": "2025-ben az EU 164,2 millió tonna nyerstejet termelt, ami 1,5%-os növekedést jelent 2024-hez képest. A tehéntej a teljes termelés körülbelül 97%-át tette ki. Németország volt a legnagyobb tehéntejtermelő, ezt követte Franciaország és Lengyelország.",
   "textNoteDescription": "Jegyzet",
-  "textNote": "sdchdc",
+  "textNote": "Az adatok a gazdaságok teljes nyerstejtermelésére vonatkoznak, beleértve a tehén-, juh-, kecske- és bivalytejet is. Az adatok ezer tonnában vannak kifejezve, és magukban foglalják a tejüzemekbe szállított tejet, valamint a gazdaságokban felhasznált tejet.",
   "textSourceDescription": "Forrás",
-  "textSource": "sdcshdc",
+  "textSource": "Eurostat (2026)",
   "linkDataAccessDescription": "Hozzáférés az adatokhoz",
-  "extraInfo_DE": "Németország felgyorsítja a megújuló energia elterjedését, és 2030-ra a 80%-os tiszta energia elérését tűzi ki célul",
-  "extraInfo_FR": "A francia parlament országos tiltakozások közepette jóváhagyta a jelentős bevándorlási reformról szóló törvényjavaslatot",
-  "legend1": "Nincs adat",
+  "legend1": "Nincsenek elérhető adatok",
+  "customUnitLabel": "ezer tonna",
   "tooltipExtraInfoLabel": "Kattintson ide"
 }
