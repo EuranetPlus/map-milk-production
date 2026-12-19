@@ -1,13 +1,12 @@
 {
-  "title": "Które kraje UE oferują najlepsze perspektywy zatrudnienia?",
-  "subtitle": "Szacuje się, że przyszły wzrost zatrudnienia w tych krajach w latach 2022–2035 wyniesie 5,6%.",
+  "title": "Ile mleka produkuje się w UE?",
+  "subtitle": "W 2025 roku UE wyprodukowała 164,2 mln ton mleka surowego, co stanowi wzrost o 1,5% w porównaniu z 2024 rokiem. Mleko krowie stanowiło około 97% całkowitej produkcji. Największym producentem mleka krowiego były Niemcy, a następnie Francja i Polska.",
   "textNoteDescription": "Notatka",
-  "textNote": "sdchdc",
+  "textNote": "Dane odnoszą się do całkowitej produkcji mleka surowego w gospodarstwach rolnych, w tym mleka od krów, owiec, kóz i bawołów. Dane wyrażone są w tysiącach ton i obejmują zarówno mleko dostarczone do mleczarni, jak i mleko zużyte w gospodarstwach rolnych.",
   "textSourceDescription": "Źródło",
-  "textSource": "sdcshdc",
-  "linkDataAccessDescription": "Uzyskaj dostęp do danych",
-  "extraInfo_DE": "Niemcy przyspieszają wdrażanie energii odnawialnej, dążąc do 80% czystej energii do 2030 r.",
-  "extraInfo_FR": "Parlament francuski zatwierdza projekt ustawy o dużej reformie imigracyjnej w obliczu ogólnokrajowych protestów",
+  "textSource": "Eurostat (2026)",
+  "linkDataAccessDescription": "Dostęp do danych",
   "legend1": "Brak dostępnych danych",
+  "customUnitLabel": "tysiąc ton",
   "tooltipExtraInfoLabel": "Kliknij tutaj"
 }
