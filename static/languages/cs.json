@@ -1,13 +1,12 @@
 {
-  "title": "Které země EU nabízejí nejlepší vyhlídky na zaměstnání?",
-  "subtitle": "Budoucí růst zaměstnanosti v těchto zemích v letech 2022-2035 se odhaduje na 5,6 %.",
+  "title": "Kolik mléka se vyprodukuje v celé EU?",
+  "subtitle": "V roce 2025 vyprodukovala EU 164,2 milionu tun syrového mléka, což představuje nárůst o 1,5 % ve srovnání s rokem 2024. Kravské mléko tvořilo přibližně 97 % celkové produkce. Největším producentem kravského mléka bylo Německo, následované Francií a Polskem.",
   "textNoteDescription": "Poznámka",
-  "textNote": "sdchdc",
+  "textNote": "Údaje se vztahují k celkové produkci syrového mléka na farmách, včetně mléka od krav, ovcí, koz a buvolů. Data jsou vyjádřena v tisících tun a zahrnují mléko dodané do mlékáren i mléko spotřebované na farmách.",
   "textSourceDescription": "Zdroj",
-  "textSource": "sdcshdc",
+  "textSource": "Eurostat (2026)",
   "linkDataAccessDescription": "Přístup k datům",
-  "extraInfo_DE": "Německo urychluje zavádění obnovitelné energie a do roku 2030 si klade za cíl 80 % čisté energie",
-  "extraInfo_FR": "Francouzský parlament schválil návrh zákona o velké imigrační reformě uprostřed celonárodních protestů",
-  "legend1": "Nejsou k dispozici žádné údaje",
+  "legend1": "Žádné údaje k dispozici",
+  "customUnitLabel": "tisíc tun",
   "tooltipExtraInfoLabel": "Klikněte zde"
 }
