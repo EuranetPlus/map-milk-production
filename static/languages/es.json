@@ -1,13 +1,12 @@
 {
-  "title": "¿Qué países de la UE ofrecen las mejores perspectivas de empleo?",
-  "subtitle": "Se estima que el crecimiento futuro del empleo en estos países en el período 2022-2035 será del 5,6%.",
+  "title": "¿Cuánta leche se produce en la UE?",
+  "subtitle": "En 2025, la UE produjo 164,2 millones de toneladas de leche cruda, lo que supone un aumento del 1,5 % con respecto a 2024. La leche de vaca representó aproximadamente el 97 % de la producción total. Alemania fue el mayor productor de leche de vaca, seguida de Francia y Polonia.",
   "textNoteDescription": "Nota",
-  "textNote": "sdchdc",
+  "textNote": "Las cifras se refieren a la producción total de leche cruda en las explotaciones ganaderas, incluyendo la leche de vacas, ovejas, cabras y búfalas. Los datos se expresan en miles de toneladas e incluyen tanto la leche entregada a las plantas de procesamiento como la leche utilizada en las propias explotaciones.",
   "textSourceDescription": "Fuente",
-  "textSource": "sdcshdc",
+  "textSource": "Eurostat (2026)",
   "linkDataAccessDescription": "Acceder a los datos",
-  "extraInfo_DE": "Alemania acelera el despliegue de energía renovable y aspira a que el 80 % de su energía sea limpia en 2030",
-  "extraInfo_FR": "El Parlamento francés aprueba un importante proyecto de ley de reforma migratoria en medio de protestas a nivel nacional",
   "legend1": "No hay datos disponibles",
+  "customUnitLabel": "mil toneladas",
   "tooltipExtraInfoLabel": "haga clic aquí"
 }
