@@ -1,13 +1,12 @@
 {
-  "title": "Vilka EU-länder erbjuder de bästa sysselsättningsmöjligheterna?",
-  "subtitle": "Framtida sysselsättningstillväxt i dessa länder 2022-2035 beräknas till 5,6 %.",
+  "title": "Hur mycket mjölk produceras i EU?",
+  "subtitle": "År 2025 producerade EU 164,2 miljoner ton obehandlad mjölk, en ökning med 1,5 % jämfört med 2024. Komjölk stod för cirka 97 % av den totala produktionen. Tyskland var den största producenten av komjölk, följt av Frankrike och Polen.",
   "textNoteDescription": "Notera",
-  "textNote": "sdchdc",
+  "textNote": "Siffrorna avser den totala produktionen av råmjölk på gårdar, inklusive mjölk från kor, får, getter och bufflar. Uppgifterna uttrycks i tusen ton och inkluderar mjölk som levereras till mejerier samt mjölk som används på gårdar.",
   "textSourceDescription": "Källa",
-  "textSource": "sdcshdc",
-  "linkDataAccessDescription": "Få åtkomst till data",
-  "extraInfo_DE": "Tyskland accelererar utbyggnaden av förnybar energi, siktar på 80 % ren kraft till 2030",
-  "extraInfo_FR": "Det franska parlamentet godkänner lagförslaget om stora invandringsreformer under rikstäckande protester",
+  "textSource": "Eurostat (2026)",
+  "linkDataAccessDescription": "Åtkomst till data",
   "legend1": "Inga data tillgängliga",
+  "customUnitLabel": "tusen ton",
   "tooltipExtraInfoLabel": "Klicka här"
 }
