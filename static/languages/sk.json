@@ -1,13 +1,12 @@
 {
-  "title": "Ktoré krajiny EÚ ponúkajú najlepšie vyhliadky na zamestnanie?",
-  "subtitle": "Budúci rast zamestnanosti v týchto krajinách v rokoch 2022-2035 sa odhaduje na 5,6 %.",
+  "title": "Koľko mlieka sa vyprodukuje v celej EÚ?",
+  "subtitle": "V roku 2025 vyprodukovala EÚ 164,2 milióna ton surového mlieka, čo predstavuje nárast o 1,5 % v porovnaní s rokom 2024. Kravské mlieko tvorilo približne 97 % celkovej produkcie. Najväčším producentom kravského mlieka bolo Nemecko, nasledované Francúzskom a Poľskom.",
   "textNoteDescription": "Poznámka",
-  "textNote": "sdchdc",
+  "textNote": "Údaje sa vzťahujú na celkovú produkciu surového mlieka na farmách vrátane mlieka od kráv, oviec, kôz a byvolíc. Údaje sú vyjadrené v tisícoch tonách a zahŕňajú mlieko dodané do mliekarenských závodov, ako aj mlieko spotrebované na farmách.",
   "textSourceDescription": "Zdroj",
-  "textSource": "sdcshdc",
+  "textSource": "Eurostat (2026)",
   "linkDataAccessDescription": "Prístup k údajom",
-  "extraInfo_DE": "Nemecko urýchľuje zavádzanie energie z obnoviteľných zdrojov a do roku 2030 má za cieľ dosiahnuť 80 % čistej energie",
-  "extraInfo_FR": "Francúzsky parlament počas celonárodných protestov schválil návrh zákona o veľkej imigračnej reforme",
   "legend1": "Nie sú k dispozícii žiadne údaje",
+  "customUnitLabel": "tisíc ton",
   "tooltipExtraInfoLabel": "Kliknite sem"
 }
