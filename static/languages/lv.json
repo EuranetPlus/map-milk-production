@@ -1,13 +1,12 @@
 {
-  "title": "Kuras ES valstis piedāvā vislabākās nodarbinātības izredzes?",
-  "subtitle": "Nākotnes nodarbinātības pieaugums šajās valstīs 2022.-2035.gadā tiek lēsts 5,6% apmērā.",
+  "title": "Cik daudz piena tiek saražots visā ES?",
+  "subtitle": "2025. gadā ES saražoja 164,2 miljonus tonnu nepasterizēta piena, kas ir par 1,5 % vairāk nekā 2024. gadā. Govs piens veidoja aptuveni 97 % no kopējās produkcijas. Vācija bija lielākā govs piena ražotāja, tai sekoja Francija un Polija.",
   "textNoteDescription": "Piezīme",
-  "textNote": "sdchdc",
+  "textNote": "Skaitļi attiecas uz kopējo neapstrādāta piena ražošanu saimniecībās, ieskaitot pienu no govīm, aitām, kazām un bifeļiem. Dati ir izteikti tūkstošos tonnu un ietver gan piena pārstrādes uzņēmumiem piegādāto pienu, gan saimniecībās izmantoto pienu.",
   "textSourceDescription": "Avots",
-  "textSource": "sdcshdc",
+  "textSource": "Eurostat (2026)",
   "linkDataAccessDescription": "Piekļūstiet datiem",
-  "extraInfo_DE": "Vācija paātrina atjaunojamās enerģijas ieviešanu, paredz 80% tīras enerģijas līdz 2030. gadam",
-  "extraInfo_FR": "Francijas parlaments valsts mēroga protestu laikā apstiprina nozīmīgo imigrācijas reformas likumprojektu",
-  "legend1": "Nav pieejami dati",
+  "legend1": "Dati nav pieejami",
+  "customUnitLabel": "tūkstoši tonnu",
   "tooltipExtraInfoLabel": "Noklikšķiniet šeit"
 }
