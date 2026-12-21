@@ -1,12 +1,12 @@
 {
   "title": "Mennyi tejet termelnek az EU-ban?",
-  "subtitle": "2025-ben az EU 164,2 millió tonna nyerstejet termelt, ami 1,5%-os növekedést jelent 2024-hez képest. A tehéntej a teljes termelés körülbelül 97%-át tette ki. Németország volt a legnagyobb tehéntejtermelő, ezt követte Franciaország és Lengyelország.",
+  "subtitle": "2025-ben az EU becslések szerint 164,2 millió tonna nyerstejet termelt, ami polgáronként 364 kg-nak felel meg. Írországban volt a legmagasabb az egy főre jutó termelés, 1678 kg, ezt követte Dánia (973 kg) és Hollandia (840 kg). Máltán volt a legalacsonyabb, polgáronként 69 kg.",
   "textNoteDescription": "Jegyzet",
   "textNote": "Az adatok a gazdaságok teljes nyerstejtermelésére vonatkoznak, beleértve a tehén-, juh-, kecske- és bivalytejet is. Az adatok ezer tonnában vannak kifejezve, és magukban foglalják a tejüzemekbe szállított tejet, valamint a gazdaságokban felhasznált tejet.",
   "textSourceDescription": "Forrás",
   "textSource": "Eurostat (2026)",
   "linkDataAccessDescription": "Hozzáférés az adatokhoz",
   "legend1": "Nincsenek elérhető adatok",
-  "customUnitLabel": "ezer tonna",
-  "tooltipExtraInfoLabel": "Kattintson ide"
+  "tooltipExtraInfoLabel": "Kattintson ide",
+  "customUnitLabel": "kg fejenként"
 }

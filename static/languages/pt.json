@@ -1,12 +1,12 @@
 {
   "title": "Qual é o volume de leite produzido em toda a UE?",
-  "subtitle": "Em 2025, a UE produziu 164,2 milhões de toneladas de leite cru, um aumento de 1,5% em comparação com 2024. O leite de vaca representou aproximadamente 97% da produção total. A Alemanha foi o maior produtor de leite de vaca, seguida pela França e pela Polônia.",
+  "subtitle": "Em 2025, a UE produziu cerca de 164,2 milhões de toneladas de leite cru, o equivalente a 364 kg por cidadão. A Irlanda registrou a maior produção per capita, com 1.678 kg, seguida pela Dinamarca (973 kg) e pelos Países Baixos (840 kg). Malta registrou o menor valor, com 69 kg por cidadão.",
   "textNoteDescription": "Observação",
   "textNote": "Os números referem-se à produção total de leite cru nas fazendas, incluindo leite de vacas, ovelhas, cabras e búfalas. Os dados são expressos em milhares de toneladas e incluem o leite entregue aos laticínios, bem como o leite utilizado nas fazendas.",
   "textSourceDescription": "Fonte",
   "textSource": "Eurostat (2026)",
   "linkDataAccessDescription": "Acesse os dados",
   "legend1": "Não há dados disponíveis.",
-  "customUnitLabel": "mil toneladas",
-  "tooltipExtraInfoLabel": "Clique aqui"
+  "tooltipExtraInfoLabel": "Clique aqui",
+  "customUnitLabel": "kg por pessoa"
 }

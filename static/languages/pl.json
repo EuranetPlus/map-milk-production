@@ -1,12 +1,12 @@
 {
   "title": "Ile mleka produkuje się w UE?",
-  "subtitle": "W 2025 roku UE wyprodukowała 164,2 mln ton mleka surowego, co stanowi wzrost o 1,5% w porównaniu z 2024 rokiem. Mleko krowie stanowiło około 97% całkowitej produkcji. Największym producentem mleka krowiego były Niemcy, a następnie Francja i Polska.",
+  "subtitle": "Szacuje się, że w 2025 roku UE wyprodukowała 164,2 mln ton surowego mleka, co odpowiada 364 kg na mieszkańca. Najwyższą produkcję na mieszkańca odnotowała Irlandia – 1678 kg, następnie Dania (973 kg) i Holandia (840 kg). Najniższą produkcję na mieszkańca odnotowała Malta – 69 kg na mieszkańca.",
   "textNoteDescription": "Notatka",
   "textNote": "Dane odnoszą się do całkowitej produkcji mleka surowego w gospodarstwach rolnych, w tym mleka od krów, owiec, kóz i bawołów. Dane wyrażone są w tysiącach ton i obejmują zarówno mleko dostarczone do mleczarni, jak i mleko zużyte w gospodarstwach rolnych.",
   "textSourceDescription": "Źródło",
   "textSource": "Eurostat (2026)",
   "linkDataAccessDescription": "Dostęp do danych",
   "legend1": "Brak dostępnych danych",
-  "customUnitLabel": "tysiąc ton",
-  "tooltipExtraInfoLabel": "Kliknij tutaj"
+  "tooltipExtraInfoLabel": "Kliknij tutaj",
+  "customUnitLabel": "kg na osobę"
 }

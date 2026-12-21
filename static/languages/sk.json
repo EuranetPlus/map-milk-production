@@ -1,12 +1,12 @@
 {
   "title": "Koľko mlieka sa vyprodukuje v celej EÚ?",
-  "subtitle": "V roku 2025 vyprodukovala EÚ 164,2 milióna ton surového mlieka, čo predstavuje nárast o 1,5 % v porovnaní s rokom 2024. Kravské mlieko tvorilo približne 97 % celkovej produkcie. Najväčším producentom kravského mlieka bolo Nemecko, nasledované Francúzskom a Poľskom.",
+  "subtitle": "V roku 2025 vyprodukovala EÚ odhadom 164,2 milióna ton surového mlieka, čo zodpovedá 364 kg na obyvateľa. Najvyššiu produkciu na obyvateľa zaznamenalo Írsko s 1 678 kg, nasledované Dánskom (973 kg) a Holandskom (840 kg). Najnižšiu produkciu zaznamenala Malta s 69 kg na obyvateľa.",
   "textNoteDescription": "Poznámka",
   "textNote": "Údaje sa vzťahujú na celkovú produkciu surového mlieka na farmách vrátane mlieka od kráv, oviec, kôz a byvolíc. Údaje sú vyjadrené v tisícoch tonách a zahŕňajú mlieko dodané do mliekarenských závodov, ako aj mlieko spotrebované na farmách.",
   "textSourceDescription": "Zdroj",
   "textSource": "Eurostat (2026)",
   "linkDataAccessDescription": "Prístup k údajom",
   "legend1": "Nie sú k dispozícii žiadne údaje",
-  "customUnitLabel": "tisíc ton",
-  "tooltipExtraInfoLabel": "Kliknite sem"
+  "tooltipExtraInfoLabel": "Kliknite sem",
+  "customUnitLabel": "kg na obyvateľa"
 }

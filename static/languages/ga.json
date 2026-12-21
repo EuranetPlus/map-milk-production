@@ -1,12 +1,12 @@
 {
   "title": "Cé mhéad bainne a tháirgtear ar fud an AE?",
-  "subtitle": "Sa bhliain 2025, tháirg an AE 164.2 milliún tonna bainne amh, méadú 1.5% i gcomparáid le 2024. Bhain bainne bó thart ar 97% den táirgeadh iomlán. Ba í an Ghearmáin an táirgeoir bainne bó ba mhó, agus an Fhrainc agus an Pholainn ina diaidh sin.",
+  "subtitle": "Meastar gur tháirg an AE thart ar 164.2 milliún tonna bainne amh sa bhliain 2025, arb ionann é agus 364 kg in aghaidh an tsaoránaigh. Ba in Éirinn a bhí an táirgeadh is airde in aghaidh an duine, ag 1,678 kg, agus an Danmhairg (973 kg) agus an Ísiltír (840 kg) ina diaidh. Ba i Málta a bhí an figiúr is ísle, ag 69 kg in aghaidh an tsaoránaigh.",
   "textNoteDescription": "Nóta",
-  "textNote": "Tagraíonn na figiúirí do tháirgeadh iomlán bainne amh ar fheirmeacha, lena n-áirítear bainne ó bha, caoirigh, gabhair agus buabhaill. Léirítear sonraí i mílte tonna agus áirítear bainne a sheachadtar chuig déiríochtaí chomh maith le bainne a úsáidtear ar fheirmeacha.",
+  "textNote": "Tagraíonn na figiúirí do tháirgeadh iomlán bainne amh ar fheirmeacha, lena n-áirítear bainne ó bha, caoirigh, gabhair agus buabhaill. Léirítear sonraí i mílte tonna agus áirítear leo bainne a sheachadtar chuig déiríochtaí chomh maith le bainne a úsáidtear ar fheirmeacha.",
   "textSourceDescription": "Foinse",
   "textSource": "Eurostat (2026)",
   "linkDataAccessDescription": "Rochtain ar na sonraí",
   "legend1": "Níl aon sonraí ar fáil",
-  "customUnitLabel": "míle tonna",
-  "tooltipExtraInfoLabel": "Cliceáil anseo"
+  "tooltipExtraInfoLabel": "Cliceáil anseo",
+  "customUnitLabel": "kg in aghaidh an duine"
 }

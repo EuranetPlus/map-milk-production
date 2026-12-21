@@ -1,14 +1,15 @@
 import { writable } from 'svelte/store';
+
 export const mapConfig = writable({
   "title": "How much milk is produced across the EU?",
-  "subtitle": "In 2025, the EU produced 164.2 million tonnes of raw milk, an increase of 1.5% compared to 2024. Cow’s milk accounted for approximately 97% of total production. Germany was the largest producer of cow’s milk, followed by France and Poland.",
+  "subtitle": "In 2025, the EU produced an estimated 164.2 million tonnes of raw milk, equivalent to 364 kg per citizen. Ireland recorded the highest production per capita at 1,678 kg, followed by Denmark (973 kg) and the Netherlands (840 kg). Malta recorded the lowest figure at 69 kg per citizen.",
   "colourSchemeClasses": 7,
-  "data": "country,id,value,extraInfo,text_content,link_text,link_url_target,audio_url_1,audio_url_2,audio_url_3,image_url_source,image_url_target,video_url\nAustria,AT,4118,false,,,,,,,,,\nBelgium,BE,4661,false,,,,,,,,,\nBulgaria,BG,786,false,,,,,,,,,\nCyprus,CY,416,false,,,,,,,,,\nCzechia,CZ,3494,false,,,,,,,,,\nGermany,DE,34123,false,,,,,,,,,\nDenmark,DK,5833,false,,,,,,,,,\nEstonia,EE,941,false,,,,,,,,,\nGreece,EL,2006,false,,,,,,,,,\nSpain,ES,8511,false,,,,,,,,,\nFinland,FI,2209,false,,,,,,,,,\nFrance,FR,25804,false,,,,,,,,,\nCroatia,HR,441,false,,,,,,,,,\nHungary,HU,2122,false,,,,,,,,,\nIreland,IE,9129,false,,,,,,,,,\nItaly,IT,14209,false,,,,,,,,,\nLithuania,LT,1536,false,,,,,,,,,\nLuxembourg,LU,486,false,,,,,,,,,\nLatvia,LV,979,false,,,,,,,,,\nMalta,MT,40,false,,,,,,,,,\nNetherlands,NL,15155,false,,,,,,,,,\nPoland,PL,16292,false,,,,,,,,,\nPortugal,PT,2049,false,,,,,,,,,\nRomania,RO,4439,false,,,,,,,,,\nSweden,SE,2919,false,,,,,,,,,\nSlovenia,SI,611,false,,,,,,,,,\nSlovakia,SK,921,false,,,,,,,,,",
+  "data": "country,id,value,extraInfo,text_content,link_text,link_url_target,audio_url_1,audio_url_2,audio_url_3,image_url_source,image_url_target,video_url\nAustria,AT,448,false,,,,,,,,,\nBelgium,BE,392,false,,,,,,,,,\nBulgaria,BG,122,false,,,,,,,,,\nCyprus,CY,423,false,,,,,,,,,\nCzechia,CZ,320,false,,,,,,,,,\nGermany,DE,408,false,,,,,,,,,\nDenmark,DK,973,false,,,,,,,,,\nEstonia,EE,685,false,,,,,,,,,\nGreece,EL,193,false,,,,,,,,,\nSpain,ES,173,false,,,,,,,,,\nFinland,FI,394,false,,,,,,,,,\nFrance,FR,375,false,,,,,,,,,\nCroatia,HR,114,false,,,,,,,,,\nHungary,HU,222,false,,,,,,,,,\nIreland,IE,1678,false,,,,,,,,,\nItaly,IT,241,false,,,,,,,,,\nLithuania,LT,531,false,,,,,,,,,\nLuxembourg,LU,723,false,,,,,,,,,\nLatvia,LV,526,false,,,,,,,,,\nMalta,MT,69,false,,,,,,,,,\nNetherlands,NL,840,false,,,,,,,,,\nPoland,PL,446,false,,,,,,,,,\nPortugal,PT,180,false,,,,,,,,,\nRomania,RO,233,false,,,,,,,,,\nSweden,SE,276,false,,,,,,,,,\nSlovenia,SI,288,false,,,,,,,,,\nSlovakia,SK,170,false,,,,,,,,,",
   "parsedData": [
     {
       "country": "Austria",
       "id": "AT",
-      "value": 4118,
+      "value": 448,
       "extraInfo": false,
       "text_content": "",
       "link_text": "",
@@ -23,7 +24,7 @@ export const mapConfig = writable({
     {
       "country": "Belgium",
       "id": "BE",
-      "value": 4661,
+      "value": 392,
       "extraInfo": false,
       "text_content": "",
       "link_text": "",
@@ -38,7 +39,7 @@ export const mapConfig = writable({
     {
       "country": "Bulgaria",
       "id": "BG",
-      "value": 786,
+      "value": 122,
       "extraInfo": false,
       "text_content": "",
       "link_text": "",
@@ -53,7 +54,7 @@ export const mapConfig = writable({
     {
       "country": "Cyprus",
       "id": "CY",
-      "value": 416,
+      "value": 423,
       "extraInfo": false,
       "text_content": "",
       "link_text": "",
@@ -68,7 +69,7 @@ export const mapConfig = writable({
     {
       "country": "Czechia",
       "id": "CZ",
-      "value": 3494,
+      "value": 320,
       "extraInfo": false,
       "text_content": "",
       "link_text": "",
@@ -83,7 +84,7 @@ export const mapConfig = writable({
     {
       "country": "Germany",
       "id": "DE",
-      "value": 34123,
+      "value": 408,
       "extraInfo": false,
       "text_content": "",
       "link_text": "",
@@ -98,7 +99,7 @@ export const mapConfig = writable({
     {
       "country": "Denmark",
       "id": "DK",
-      "value": 5833,
+      "value": 973,
       "extraInfo": false,
       "text_content": "",
       "link_text": "",
@@ -113,7 +114,7 @@ export const mapConfig = writable({
     {
       "country": "Estonia",
       "id": "EE",
-      "value": 941,
+      "value": 685,
       "extraInfo": false,
       "text_content": "",
       "link_text": "",
@@ -128,7 +129,7 @@ export const mapConfig = writable({
     {
       "country": "Greece",
       "id": "EL",
-      "value": 2006,
+      "value": 193,
       "extraInfo": false,
       "text_content": "",
       "link_text": "",
@@ -143,7 +144,7 @@ export const mapConfig = writable({
     {
       "country": "Spain",
       "id": "ES",
-      "value": 8511,
+      "value": 173,
       "extraInfo": false,
       "text_content": "",
       "link_text": "",
@@ -158,7 +159,7 @@ export const mapConfig = writable({
     {
       "country": "Finland",
       "id": "FI",
-      "value": 2209,
+      "value": 394,
       "extraInfo": false,
       "text_content": "",
       "link_text": "",
@@ -173,7 +174,7 @@ export const mapConfig = writable({
     {
       "country": "France",
       "id": "FR",
-      "value": 25804,
+      "value": 375,
       "extraInfo": false,
       "text_content": "",
       "link_text": "",
@@ -188,7 +189,7 @@ export const mapConfig = writable({
     {
       "country": "Croatia",
       "id": "HR",
-      "value": 441,
+      "value": 114,
       "extraInfo": false,
       "text_content": "",
       "link_text": "",
@@ -203,7 +204,7 @@ export const mapConfig = writable({
     {
       "country": "Hungary",
       "id": "HU",
-      "value": 2122,
+      "value": 222,
       "extraInfo": false,
       "text_content": "",
       "link_text": "",
@@ -218,7 +219,7 @@ export const mapConfig = writable({
     {
       "country": "Ireland",
       "id": "IE",
-      "value": 9129,
+      "value": 1678,
       "extraInfo": false,
       "text_content": "",
       "link_text": "",
@@ -233,7 +234,7 @@ export const mapConfig = writable({
     {
       "country": "Italy",
       "id": "IT",
-      "value": 14209,
+      "value": 241,
       "extraInfo": false,
       "text_content": "",
       "link_text": "",
@@ -248,7 +249,7 @@ export const mapConfig = writable({
     {
       "country": "Lithuania",
       "id": "LT",
-      "value": 1536,
+      "value": 531,
       "extraInfo": false,
       "text_content": "",
       "link_text": "",
@@ -263,7 +264,7 @@ export const mapConfig = writable({
     {
       "country": "Luxembourg",
       "id": "LU",
-      "value": 486,
+      "value": 723,
       "extraInfo": false,
       "text_content": "",
       "link_text": "",
@@ -278,7 +279,7 @@ export const mapConfig = writable({
     {
       "country": "Latvia",
       "id": "LV",
-      "value": 979,
+      "value": 526,
       "extraInfo": false,
       "text_content": "",
       "link_text": "",
@@ -293,7 +294,7 @@ export const mapConfig = writable({
     {
       "country": "Malta",
       "id": "MT",
-      "value": 40,
+      "value": 69,
       "extraInfo": false,
       "text_content": "",
       "link_text": "",
@@ -308,7 +309,7 @@ export const mapConfig = writable({
     {
       "country": "Netherlands",
       "id": "NL",
-      "value": 15155,
+      "value": 840,
       "extraInfo": false,
       "text_content": "",
       "link_text": "",
@@ -323,7 +324,7 @@ export const mapConfig = writable({
     {
       "country": "Poland",
       "id": "PL",
-      "value": 16292,
+      "value": 446,
       "extraInfo": false,
       "text_content": "",
       "link_text": "",
@@ -338,7 +339,7 @@ export const mapConfig = writable({
     {
       "country": "Portugal",
       "id": "PT",
-      "value": 2049,
+      "value": 180,
       "extraInfo": false,
       "text_content": "",
       "link_text": "",
@@ -353,7 +354,7 @@ export const mapConfig = writable({
     {
       "country": "Romania",
       "id": "RO",
-      "value": 4439,
+      "value": 233,
       "extraInfo": false,
       "text_content": "",
       "link_text": "",
@@ -368,7 +369,7 @@ export const mapConfig = writable({
     {
       "country": "Sweden",
       "id": "SE",
-      "value": 2919,
+      "value": 276,
       "extraInfo": false,
       "text_content": "",
       "link_text": "",
@@ -383,7 +384,7 @@ export const mapConfig = writable({
     {
       "country": "Slovenia",
       "id": "SI",
-      "value": 611,
+      "value": 288,
       "extraInfo": false,
       "text_content": "",
       "link_text": "",
@@ -398,7 +399,7 @@ export const mapConfig = writable({
     {
       "country": "Slovakia",
       "id": "SK",
-      "value": 921,
+      "value": 170,
       "extraInfo": false,
       "text_content": "",
       "link_text": "",
@@ -435,11 +436,11 @@ export const mapConfig = writable({
   "legend1": "No data available",
   "legend1Color": "#E0E0E0",
   "customUnitLabelAvailable": true,
-  "customUnitLabel": "thousand tonnes",
+  "customUnitLabel": "kg per capita",
   "tooltipExtraInfoLabel": "Click here",
   "translate": {
     "title": "How much milk is produced across the EU?",
-    "subtitle": "In 2025, the EU produced 164.2 million tonnes of raw milk, an increase of 1.5% compared to 2024. Cow’s milk accounted for approximately 97% of total production. Germany was the largest producer of cow’s milk, followed by France and Poland.",
+    "subtitle": "In 2025, the EU produced an estimated 164.2 million tonnes of raw milk, equivalent to 364 kg per citizen. Ireland recorded the highest production per capita at 1,678 kg, followed by Denmark (973 kg) and the Netherlands (840 kg). Malta recorded the lowest figure at 69 kg per citizen.",
     "textNoteDescription": "Note",
     "textNote": "Figures refer to total raw milk production on farms, including milk from cows, sheep, goats and buffaloes. Data are expressed in thousand tonnes and include milk delivered to dairies as well as milk used on farms.",
     "textSourceDescription": "Source",

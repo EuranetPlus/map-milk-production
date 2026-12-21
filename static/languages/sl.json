@@ -1,12 +1,12 @@
 {
   "title": "Koliko mleka se proizvede v EU?",
-  "subtitle": "Leta 2025 je EU proizvedla 164,2 milijona ton surovega mleka, kar je 1,5 % več kot leta 2024. Kravje mleko je predstavljalo približno 97 % celotne proizvodnje. Nemčija je bila največja proizvajalka kravjega mleka, sledili sta ji Francija in Poljska.",
+  "subtitle": "Leta 2025 je EU proizvedla približno 164,2 milijona ton surovega mleka, kar ustreza 364 kg na prebivalca. Irska je zabeležila najvišjo proizvodnjo na prebivalca, in sicer 1.678 kg, sledili sta ji Danska (973 kg) in Nizozemska (840 kg). Malta je zabeležila najnižjo številko, in sicer 69 kg na prebivalca.",
   "textNoteDescription": "Opomba",
   "textNote": "Številke se nanašajo na skupno proizvodnjo surovega mleka na kmetijah, vključno z mlekom krav, ovac, koz in bivolov. Podatki so izraženi v tisoč tonah in vključujejo mleko, dostavljeno mlekarnam, ter mleko, porabljeno na kmetijah.",
   "textSourceDescription": "Vir",
   "textSource": "Eurostat (2026)",
   "linkDataAccessDescription": "Dostop do podatkov",
   "legend1": "Ni na voljo podatkov",
-  "customUnitLabel": "tisoč ton",
-  "tooltipExtraInfoLabel": "Kliknite tukaj"
+  "tooltipExtraInfoLabel": "Kliknite tukaj",
+  "customUnitLabel": "kg na prebivalca"
 }

@@ -1,12 +1,12 @@
 {
   "title": "Kuinka paljon maitoa tuotetaan EU:ssa?",
-  "subtitle": "Vuonna 2025 EU tuotti 164,2 miljoonaa tonnia raakamaitoa, mikä on 1,5 % enemmän kuin vuonna 2024. Lehmänmaidon osuus kokonaistuotannosta oli noin 97 %. Saksa oli suurin lehmänmaidon tuottaja, jota seurasivat Ranska ja Puola.",
+  "subtitle": "Vuonna 2025 EU tuotti arviolta 164,2 miljoonaa tonnia raakamaitoa, mikä vastaa 364 kiloa asukasta kohden. Irlannissa tuotanto henkeä kohti oli suurin, 1 678 kiloa, jota seurasivat Tanska (973 kg) ja Alankomaat (840 kg). Maltalla tuotanto oli pienin, 69 kiloa asukasta kohden.",
   "textNoteDescription": "Huomautus",
   "textNote": "Luvut viittaavat maatilojen raakamaidon kokonaistuotantoon, mukaan lukien lehmien, lampaiden, vuohien ja puhvelien maito. Tiedot ilmaistaan tuhansina tonneina ja sisältävät sekä meijereille toimitetun maidon että maatiloilla käytetyn maidon.",
   "textSourceDescription": "Lähde",
   "textSource": "Eurostat (2026)",
   "linkDataAccessDescription": "Käytä tietoja",
   "legend1": "Ei tietoja saatavilla",
-  "customUnitLabel": "tuhat tonnia",
-  "tooltipExtraInfoLabel": "Klikkaa tästä"
+  "tooltipExtraInfoLabel": "Klikkaa tästä",
+  "customUnitLabel": "kg henkeä kohti"
 }

@@ -1,12 +1,12 @@
 {
   "title": "Kiek pieno pagaminama visoje ES?",
-  "subtitle": "2025 m. ES pagamino 164,2 mln. tonų žalio pieno – 1,5 % daugiau nei 2024 m. Karvės pienas sudarė apie 97 % visos produkcijos. Didžiausia karvės pieno gamintoja buvo Vokietija, po jos sekė Prancūzija ir Lenkija.",
+  "subtitle": "2025 m. ES pagamino apie 164,2 mln. tonų žalio pieno, tai atitinka 364 kg vienam gyventojui. Didžiausia gamyba vienam gyventojui užfiksuota Airijoje – 1 678 kg, po jos seka Danija (973 kg) ir Nyderlandai (840 kg). Mažiausias rodiklis užfiksuotas Maltoje – 69 kg vienam gyventojui.",
   "textNoteDescription": "Pastaba",
   "textNote": "Pateikti skaičiai rodo bendrą žalio pieno gamybą ūkiuose, įskaitant karvių, avių, ožkų ir buivolių pieną. Duomenys pateikti tūkstančiais tonų ir apima tiek pieninėms pristatytą, tiek ūkiuose sunaudotą pieną.",
   "textSourceDescription": "Šaltinis",
   "textSource": "Eurostatas (2026 m.)",
   "linkDataAccessDescription": "Prieiga prie duomenų",
   "legend1": "Nėra duomenų",
-  "customUnitLabel": "tūkstantis tonų",
-  "tooltipExtraInfoLabel": "Spustelėkite čia"
+  "tooltipExtraInfoLabel": "Spustelėkite čia",
+  "customUnitLabel": "kg vienam gyventojui"
 }

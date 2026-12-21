@@ -1,12 +1,12 @@
 {
   "title": "How much milk is produced across the EU?",
-  "subtitle": "In 2025, the EU produced 164.2 million tonnes of raw milk, an increase of 1.5% compared to 2024. Cow’s milk accounted for approximately 97% of total production. Germany was the largest producer of cow’s milk, followed by France and Poland.",
+  "subtitle": "In 2025, the EU produced an estimated 164.2 million tonnes of raw milk, equivalent to 364 kg per citizen. Ireland recorded the highest production per capita at 1,678 kg, followed by Denmark (973 kg) and the Netherlands (840 kg). Malta recorded the lowest figure at 69 kg per citizen.",
   "textNoteDescription": "Note",
   "textNote": "Figures refer to total raw milk production on farms, including milk from cows, sheep, goats and buffaloes. Data are expressed in thousand tonnes and include milk delivered to dairies as well as milk used on farms.",
   "textSourceDescription": "Source",
   "textSource": "Eurostat (2026)",
   "linkDataAccessDescription": "Access the data",
   "legend1": "No data available",
-  "customUnitLabel": "thousand tonnes",
-  "tooltipExtraInfoLabel": "Click here"
+  "tooltipExtraInfoLabel": "Click here",
+  "customUnitLabel": "kg per capita"
 }

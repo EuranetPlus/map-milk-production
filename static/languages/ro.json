@@ -1,12 +1,12 @@
 {
   "title": "Cât lapte se produce în UE?",
-  "subtitle": "În 2025, UE a produs 164,2 milioane de tone de lapte crud, o creștere de 1,5% față de 2024. Laptele de vacă a reprezentat aproximativ 97% din producția totală. Germania a fost cel mai mare producător de lapte de vacă, urmată de Franța și Polonia.",
+  "subtitle": "În 2025, UE a produs aproximativ 164,2 milioane de tone de lapte crud, echivalentul a 364 kg pe cetățean. Irlanda a înregistrat cea mai mare producție pe cap de locuitor, de 1.678 kg, urmată de Danemarca (973 kg) și Țările de Jos (840 kg). Malta a înregistrat cea mai mică cifră, de 69 kg pe cetățean.",
   "textNoteDescription": "Nota",
   "textNote": "Cifrele se referă la producția totală de lapte crud din ferme, inclusiv lapte de la vaci, oi, capre și bivolițe. Datele sunt exprimate în mii de tone și includ laptele livrat către fabricile de produse lactate, precum și laptele utilizat în ferme.",
   "textSourceDescription": "Sursă",
   "textSource": "Eurostat (2026)",
   "linkDataAccessDescription": "Accesați datele",
   "legend1": "Nu sunt disponibile date",
-  "customUnitLabel": "mii de tone",
-  "tooltipExtraInfoLabel": "Click aici"
+  "tooltipExtraInfoLabel": "Click aici",
+  "customUnitLabel": "kg pe cap de locuitor"
 }

@@ -1,12 +1,12 @@
 {
   "title": "Hur mycket mjölk produceras i EU?",
-  "subtitle": "År 2025 producerade EU 164,2 miljoner ton obehandlad mjölk, en ökning med 1,5 % jämfört med 2024. Komjölk stod för cirka 97 % av den totala produktionen. Tyskland var den största producenten av komjölk, följt av Frankrike och Polen.",
+  "subtitle": "År 2025 producerade EU uppskattningsvis 164,2 miljoner ton obehandlad mjölk, vilket motsvarar 364 kg per medborgare. Irland hade den högsta produktionen per capita med 1 678 kg, följt av Danmark (973 kg) och Nederländerna (840 kg). Malta hade den lägsta siffran med 69 kg per medborgare.",
   "textNoteDescription": "Notera",
   "textNote": "Siffrorna avser den totala produktionen av råmjölk på gårdar, inklusive mjölk från kor, får, getter och bufflar. Uppgifterna uttrycks i tusen ton och inkluderar mjölk som levereras till mejerier samt mjölk som används på gårdar.",
   "textSourceDescription": "Källa",
   "textSource": "Eurostat (2026)",
   "linkDataAccessDescription": "Åtkomst till data",
   "legend1": "Inga data tillgängliga",
-  "customUnitLabel": "tusen ton",
-  "tooltipExtraInfoLabel": "Klicka här"
+  "tooltipExtraInfoLabel": "Klicka här",
+  "customUnitLabel": "kg per capita"
 }

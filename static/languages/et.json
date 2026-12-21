@@ -1,12 +1,12 @@
 {
   "title": "Kui palju piima toodetakse EL-is?",
-  "subtitle": "2025. aastal tootis EL 164,2 miljonit tonni toorpiima, mis on 1,5% rohkem kui 2024. aastal. Lehmapiim moodustas ligikaudu 97% kogutoodangust. Saksamaa oli suurim lehmapiima tootja, järgnesid Prantsusmaa ja Poola.",
+  "subtitle": "2025. aastal tootis EL hinnanguliselt 164,2 miljonit tonni toorpiima, mis teeb 364 kg elaniku kohta. Iirimaal registreeriti suurim toodang elaniku kohta, 1678 kg, millele järgnesid Taani (973 kg) ja Holland (840 kg). Maltal registreeriti madalaim näitaja, 69 kg elaniku kohta.",
   "textNoteDescription": "Märkus",
   "textNote": "Arvud viitavad farmides toodetud toorpiima kogutoodangule, sh lehma-, lamba-, kitse- ja pühvlipiimale. Andmed on väljendatud tuhandetes tonnides ja hõlmavad nii meiereidesse tarnitud piima kui ka farmides kasutatud piima.",
   "textSourceDescription": "Allikas",
   "textSource": "Eurostat (2026)",
   "linkDataAccessDescription": "Juurdepääs andmetele",
   "legend1": "Andmed pole saadaval",
-  "customUnitLabel": "tuhat tonni",
-  "tooltipExtraInfoLabel": "Kliki siia"
+  "tooltipExtraInfoLabel": "Kliki siia",
+  "customUnitLabel": "kg elaniku kohta"
 }

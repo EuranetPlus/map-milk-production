@@ -1,12 +1,12 @@
 {
   "title": "Cik daudz piena tiek saražots visā ES?",
-  "subtitle": "2025. gadā ES saražoja 164,2 miljonus tonnu nepasterizēta piena, kas ir par 1,5 % vairāk nekā 2024. gadā. Govs piens veidoja aptuveni 97 % no kopējās produkcijas. Vācija bija lielākā govs piena ražotāja, tai sekoja Francija un Polija.",
+  "subtitle": "2025. gadā ES saražoja aptuveni 164,2 miljonus tonnu nepasterizēta piena, kas atbilst 364 kg uz vienu iedzīvotāju. Vislielākais ražošanas apjoms uz vienu iedzīvotāju bija Īrijā – 1678 kg, kam sekoja Dānija (973 kg) un Nīderlande (840 kg). Viszemākais rādītājs bija Maltā – 69 kg uz vienu iedzīvotāju.",
   "textNoteDescription": "Piezīme",
   "textNote": "Skaitļi attiecas uz kopējo neapstrādāta piena ražošanu saimniecībās, ieskaitot pienu no govīm, aitām, kazām un bifeļiem. Dati ir izteikti tūkstošos tonnu un ietver gan piena pārstrādes uzņēmumiem piegādāto pienu, gan saimniecībās izmantoto pienu.",
   "textSourceDescription": "Avots",
   "textSource": "Eurostat (2026)",
   "linkDataAccessDescription": "Piekļūstiet datiem",
   "legend1": "Dati nav pieejami",
-  "customUnitLabel": "tūkstoši tonnu",
-  "tooltipExtraInfoLabel": "Noklikšķiniet šeit"
+  "tooltipExtraInfoLabel": "Noklikšķiniet šeit",
+  "customUnitLabel": "kg uz vienu iedzīvotāju"
 }

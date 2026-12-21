@@ -1,12 +1,12 @@
 {
   "title": "Wie viel Milch wird in der EU insgesamt produziert?",
-  "subtitle": "Im Jahr 2025 produzierte die EU 164,2 Millionen Tonnen Rohmilch, ein Anstieg von 1,5 % gegenüber 2024. Kuhmilch machte dabei rund 97 % der Gesamtproduktion aus. Deutschland war der größte Kuhmilchproduzent, gefolgt von Frankreich und Polen.",
+  "subtitle": "Im Jahr 2025 produzierte die EU schätzungsweise 164,2 Millionen Tonnen Rohmilch, was 364 kg pro Einwohner entspricht. Irland verzeichnete mit 1.678 kg die höchste Pro-Kopf-Produktion, gefolgt von Dänemark (973 kg) und den Niederlanden (840 kg). Malta wies mit 69 kg pro Einwohner den niedrigsten Wert auf.",
   "textNoteDescription": "Notiz",
   "textNote": "Die Zahlen beziehen sich auf die gesamte Rohmilchproduktion der landwirtschaftlichen Betriebe, einschließlich der Milch von Kühen, Schafen, Ziegen und Büffeln. Die Daten sind in Tausend Tonnen angegeben und umfassen sowohl die an Molkereien gelieferte als auch die auf den Höfen verbrauchte Milch.",
   "textSourceDescription": "Quelle",
   "textSource": "Eurostat (2026)",
   "linkDataAccessDescription": "Greifen Sie auf die Daten zu.",
   "legend1": "Keine Daten verfügbar",
-  "customUnitLabel": "tausend Tonnen",
-  "tooltipExtraInfoLabel": "klicken Sie hier"
+  "tooltipExtraInfoLabel": "klicken Sie hier",
+  "customUnitLabel": "kg pro Kopf"
 }

@@ -1,12 +1,12 @@
 {
   "title": "Quelle quantité de lait est produite dans l'ensemble de l'UE ?",
-  "subtitle": "En 2025, l’UE a produit 164,2 millions de tonnes de lait cru, soit une hausse de 1,5 % par rapport à 2024. Le lait de vache représentait environ 97 % de la production totale. L’Allemagne était le premier producteur de lait de vache, suivie de la France et de la Pologne.",
+  "subtitle": "En 2025, l'UE a produit environ 164,2 millions de tonnes de lait cru, soit 364 kg par habitant. L'Irlande a enregistré la production la plus élevée par habitant (1 678 kg), suivie du Danemark (973 kg) et des Pays-Bas (840 kg). Malte a enregistré la production la plus faible (69 kg par habitant).",
   "textNoteDescription": "Note",
   "textNote": "Les chiffres se rapportent à la production totale de lait cru dans les exploitations agricoles, incluant le lait de vache, de brebis, de chèvre et de bufflonne. Les données sont exprimées en milliers de tonnes et comprennent le lait livré aux laiteries ainsi que le lait utilisé dans les exploitations.",
   "textSourceDescription": "Source",
   "textSource": "Eurostat (2026)",
   "linkDataAccessDescription": "Accéder aux données",
   "legend1": "Aucune donnée disponible",
-  "customUnitLabel": "mille tonnes",
-  "tooltipExtraInfoLabel": "Cliquez ici"
+  "tooltipExtraInfoLabel": "Cliquez ici",
+  "customUnitLabel": "kg par habitant"
 }

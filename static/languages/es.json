@@ -1,12 +1,12 @@
 {
   "title": "¿Cuánta leche se produce en la UE?",
-  "subtitle": "En 2025, la UE produjo 164,2 millones de toneladas de leche cruda, lo que supone un aumento del 1,5 % con respecto a 2024. La leche de vaca representó aproximadamente el 97 % de la producción total. Alemania fue el mayor productor de leche de vaca, seguida de Francia y Polonia.",
+  "subtitle": "En 2025, la UE produjo aproximadamente 164,2 millones de toneladas de leche cruda, lo que equivale a 364 kg por ciudadano. Irlanda registró la mayor producción per cápita, con 1678 kg, seguida de Dinamarca (973 kg) y los Países Bajos (840 kg). Malta registró la cifra más baja, con 69 kg por ciudadano.",
   "textNoteDescription": "Nota",
   "textNote": "Las cifras se refieren a la producción total de leche cruda en las explotaciones ganaderas, incluyendo la leche de vacas, ovejas, cabras y búfalas. Los datos se expresan en miles de toneladas e incluyen tanto la leche entregada a las plantas de procesamiento como la leche utilizada en las propias explotaciones.",
   "textSourceDescription": "Fuente",
   "textSource": "Eurostat (2026)",
   "linkDataAccessDescription": "Acceder a los datos",
   "legend1": "No hay datos disponibles",
-  "customUnitLabel": "mil toneladas",
-  "tooltipExtraInfoLabel": "haga clic aquí"
+  "tooltipExtraInfoLabel": "haga clic aquí",
+  "customUnitLabel": "kg por persona"
 }

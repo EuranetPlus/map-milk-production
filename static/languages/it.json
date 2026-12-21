@@ -1,12 +1,12 @@
 {
   "title": "Quanto latte viene prodotto in tutta l'UE?",
-  "subtitle": "Nel 2025, l'UE ha prodotto 164,2 milioni di tonnellate di latte crudo, con un incremento dell'1,5% rispetto al 2024. Il latte vaccino ha rappresentato circa il 97% della produzione totale. La Germania è stata il principale produttore di latte vaccino, seguita da Francia e Polonia.",
+  "subtitle": "Nel 2025, l'UE ha prodotto circa 164,2 milioni di tonnellate di latte crudo, pari a 364 kg per abitante. L'Irlanda ha registrato la produzione pro capite più elevata, con 1.678 kg, seguita da Danimarca (973 kg) e Paesi Bassi (840 kg). Malta ha registrato il dato più basso, con 69 kg per abitante.",
   "textNoteDescription": "Nota",
   "textNote": "Le cifre si riferiscono alla produzione totale di latte crudo nelle aziende agricole, compreso il latte di vacche, pecore, capre e bufale. I dati sono espressi in migliaia di tonnellate e includono sia il latte consegnato ai caseifici sia il latte utilizzato nelle aziende agricole.",
   "textSourceDescription": "Fonte",
   "textSource": "Eurostat (2026)",
   "linkDataAccessDescription": "Accedere ai dati",
   "legend1": "Nessun dato disponibile",
-  "customUnitLabel": "migliaia di tonnellate",
-  "tooltipExtraInfoLabel": "clicca qui"
+  "tooltipExtraInfoLabel": "clicca qui",
+  "customUnitLabel": "kg per capita"
 }
